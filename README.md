@@ -16,7 +16,7 @@ own computer and reports the result back.
 | Need | How it is met |
 |---|---|
 | Lessons in a sensible order | A lesson opens only when the one before it is complete. Finishing is refused while any section is unread. |
-| Progress that cannot be inflated | Reading time is measured on the server from the last section view, and capped at the section's own minutes. A lesson pays XP once, and each flashcard answer pays once. |
+| Progress that cannot be inflated | Reading time is measured on the server between one section and the next, and capped at the section's own minutes. A lesson pays XP once, and each flashcard answer pays once. |
 | Reviews that come back when they are due | Every answer except Again lengthens the gap before a card returns. A card cannot be rated before it is due, and a gap of 21 days counts the card as known. |
 | Code that runs on the learner's computer | The site never runs code. The extension runs the lesson's own file. The browser names a slide, and the code is taken from the server's copy of the lesson. |
 | Accounts that are safe by default | Passwords are hashed with Argon2id and must pass a length rule and a short deny-list. Sign-in and sign-up are rate-limited. The session cookie is HttpOnly, and the session is held in Redis. |
